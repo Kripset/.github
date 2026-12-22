@@ -1,4 +1,4 @@
-# Kripset — Reference-State Recovery Systems
+# Kripset - Reference-State Recovery Systems
 
 Open mathematical and engineering frameworks for restoring clean baseline states across clinical, hardware, and AI systems.
 
